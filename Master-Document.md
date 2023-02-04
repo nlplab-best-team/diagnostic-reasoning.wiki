@@ -10,8 +10,18 @@
     * A process for collecting evidence.
     * An interaction (i.e., QA session) between a doctor model and a patient model.
 
+## Evaluation
+Evaluation metrics of how well a history taking system performs:
+* Automatic evaluation
+  - Final differential diagnosis
+    * In order for the final differential diagnosis to be good, the system has to possess the following abilities:
+      1. Able to collect clinical findings comprehensively given the chief complaint(s)
+      2. Able to formulate the differential based on the collected clinical findings
+* `todo` Human evaluation
+
 ## Dataset
 * DDXPlus
+  - This dataset contains the final differential diagnosis for each patient
   - `todo` How to select a subset for preliminary experiments?
 
 ## Leverage LLM’s in-context learning ability to construct the doctor model and the patient model.
