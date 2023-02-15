@@ -6,3 +6,5 @@
   3. Try prompts with InstructGPT.
 
 
+`2023年2月15日` Random Talks ~13:30pm
+* Incorporate **ranking of DDx** based on the training set statistics into diagnostic reasoning prompts
