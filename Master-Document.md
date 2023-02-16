@@ -19,6 +19,15 @@ Evaluation metrics of how well a history taking system performs:
       2. Able to formulate the final impression based on the collected clinical findings
 * `todo` Human evaluation
 
+## Experiment Setup
+1. Sample size: 5 (sanity check) -> 100 (preliminary) -> ? (depending on previous results)
+2. Groups: baseline vs. reasoning (findings review + DDx) (optionally vs. only findings review)
+3. Patient simulator: act based on a one-shot exemplar and the current patient profile
+4. Doctor model
+   1. Instruction: collect clinical findings and inform the final diagnosis vs. review findings, formulate DDx, collect clinical findings, and inform the final diagnosis
+5. Dialogue setup
+   1. Maximum number of turns: 8 (ask) + 1 (inform)
+
 ## Dataset
 * DDXPlus
   - This dataset contains the final differential diagnosis for each patient
